@@ -28,6 +28,9 @@ from northstar_infrastructure.persistence.sqlite_equity_intraday_research_timeli
     EQUITY_INTRADAY_RESEARCH_TIMELINE_SCHEMA,
     initialize_equity_intraday_research_timeline_schema,
 )
+from northstar_infrastructure.persistence.sqlite_equity_read_dependency_probe import (
+    SQLiteReadOnlyEquityReadDependencyProbe,
+)
 from northstar_infrastructure.persistence.sqlite_equity_recommendation_generation import (
     SQLiteEquityRecommendationGenerationStore,
 )
@@ -175,6 +178,7 @@ __all__ = [
     "initialize_equity_recommendation_lifecycle_schema",
     "SQLiteReadOnlyEquityCandleEvidenceSnapshotReader",
     "SQLiteReadOnlyEquityIntradayResearchTimelineReader",
+    "SQLiteReadOnlyEquityReadDependencyProbe",
     "SQLiteReadOnlyEquityRecommendationGenerationReader",
     "SQLiteReadOnlyEquityRecommendationIssuanceReader",
     "SQLiteReadOnlyEquityRecommendationLifecycleReader",
