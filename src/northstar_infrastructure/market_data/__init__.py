@@ -157,6 +157,11 @@ from northstar_infrastructure.market_data.synthetic_equity_listing_applicability
     SyntheticListingApplicabilityRecord,
     SyntheticListingApplicabilitySource,
 )
+from northstar_infrastructure.market_data.synthetic_equity_listing_eligibility import (
+    SYNTHETIC_ELIGIBILITY_PROVENANCE_PREFIX,
+    InvalidSyntheticListingEligibilityError,
+    SyntheticListingEligibilitySource,
+)
 from northstar_infrastructure.market_data.synthetic_equity_session import (
     InvalidSyntheticEquitySessionReferenceError,
     SyntheticEquityPhaseHours,
@@ -227,6 +232,9 @@ __all__ = [
     "InvalidSyntheticListingApplicabilityError",
     "SyntheticListingApplicabilityRecord",
     "SyntheticListingApplicabilitySource",
+    "SYNTHETIC_ELIGIBILITY_PROVENANCE_PREFIX",
+    "InvalidSyntheticListingEligibilityError",
+    "SyntheticListingEligibilitySource",
     "PRODUCTION_ACCEPTED_EQUITY_SESSION_EVIDENCE",
     "PRODUCTION_EQUITY_SESSION_AUTHORITY_PREFIX",
     "PRODUCTION_NSE_EQUITY_SESSION_CATALOG",
